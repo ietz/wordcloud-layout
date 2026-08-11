@@ -7,6 +7,9 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "benchmark": "vitest run --config vitest.benchmark.config.mts",
     "serve-example": "parcel examples/index.html --dist-dir examples/dist",
     "prepublish": "npm run build"
   },
@@ -17,8 +20,12 @@
   "license": "MIT",
   "devDependencies": {
     "@types/seedrandom": "^3.0.2",
+    "@vitest/browser-playwright": "^4.1.10",
     "parcel": "^2.8.0",
-    "typescript": "^4.8.4"
+    "playwright": "^1.62.1",
+    "typescript": "^4.8.4",
+    "vite": "^8.2.1",
+    "vitest": "^4.1.10"
   },
   "dependencies": {
     "seedrandom": "^3.0.5"
